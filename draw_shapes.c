@@ -1,9 +1,7 @@
 #include <stdio.h>
 #include "draw.h"
-
 /* Prints a size x size square whose left col is at startCol */
-void print_square(int leftCol, int size)
-{
+void print_square(int leftCol, int size){
   int i, j;
   int endCol = leftCol + size;
   for (int row = 0; row < size; row++){
@@ -13,7 +11,6 @@ void print_square(int leftCol, int size)
     putchar('\n');
   }
 }
-
 // Prints a triangle of specified height whose left edge is at col leftCol.
 void print_triangle(int leftCol, int size)
 {
@@ -25,4 +22,8 @@ void print_triangle(int leftCol, int size)
     putchar('\n');
   }
 }
-
+void print_arrow(int leftCol, int size)
+{
+  print_triangle(leftCol, size);
+  print_square(leftCol + 3, size); 
+}
