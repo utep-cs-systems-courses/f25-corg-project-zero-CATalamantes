@@ -5,7 +5,7 @@
 int main() 
 {
   puts("Welcome!");
-
+  int i;
   while (1) { // Infinite while loop
 
     fputs("Select which shape you want to print (Triangle = t, Square = s, Chars 5x7 = c, Arrow = a, Chars 8x12 = o, Chars 11x16 = z) or 'q' to quit\n> ", stdout);
